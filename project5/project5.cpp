@@ -17,7 +17,7 @@ int main() {
 
 		std::getline(ss, num1_str, ',');
         	std::getline(ss, num2_str, ',');
-		std::getline(ss, word, ',');
+		std::getline(ss, word);
         	
 		int num1 = std::stoi(num1_str);
         	int num2 = std::stoi(num2_str);
